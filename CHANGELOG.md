@@ -16,6 +16,10 @@ CHANGELOG of hydrogenium-pods.
   build the pods for a board and attach them to the `test` pre-release as
   `<pod>-test.uf2` (e.g. `podcraft-test.uf2`), for flashing and testing on
   hardware.
+- "Pod test build" (`pod-test.yml`): new `picopods_ref` input picks the
+  hydrogenium-pods branch/tag/SHA to build the libraries from; empty keeps
+  the default (same-named branch when it exists, else the `PICOPODS_REF`
+  repository variable / `main`).
 
 ### Pods
 - **PodCraft** (new pod): voxel sandbox game. Procedural block world
